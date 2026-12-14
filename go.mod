@@ -2,7 +2,7 @@ module github.com/voska/qbo-cli
 
 go 1.25.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/99designs/keyring v1.2.2
