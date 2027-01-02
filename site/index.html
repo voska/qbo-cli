@@ -120,6 +120,19 @@
   }
   </script>
 
+  <script type="module">
+    if (location.origin === 'https://qbo-cli.com' && location.pathname === '/') {
+      const script = document.createElement('script');
+      script.defer = true;
+      script.src = 'https://t.voska.org/script.js';
+      script.dataset.websiteId = 'ec32fd47-976f-46ef-be0d-ceb4a3edf6df';
+      script.dataset.domains = 'qbo-cli.com';
+      script.dataset.excludeSearch = 'true';
+      script.dataset.excludeHash = 'true';
+      document.head.append(script);
+    }
+  </script>
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
